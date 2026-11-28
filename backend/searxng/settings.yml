@@ -1,0 +1,30 @@
+use_default_settings:
+  engines:
+    keep_only: [brave, duckduckgo, google, mwmbl]
+
+general:
+  enable_metrics: false
+
+search:
+  formats: [json]
+
+server:
+  limiter: false
+  public_instance: false
+
+outgoing:
+  request_timeout: 4.0
+  max_request_timeout: 6.0
+
+engines:
+  - name: brave
+    disabled: false
+  - name: mwmbl
+    disabled: false
+
+plugins:
+  searx.plugins.self_info.SXNGPlugin:
+    active: false
+  searx.plugins.tracker_url_remover.SXNGPlugin:
+    # Its rules download would run on every worker startup.
+    active: false

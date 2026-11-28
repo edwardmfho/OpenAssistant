@@ -1,0 +1,23 @@
+[project]
+name = "openassistant-backend"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "httpx>=0.28,<1",
+    "playwright>=1.49,<2",
+    "pydantic>=2.12,<3",
+    "pydantic-ai-harness[codemode,skills]>=0.71.0",
+    "pydantic-ai-slim[ag-ui,anthropic,bedrock,bedrock-mantle,cohere,google,groq,huggingface,mcp,mistral,openai,typesafe,xai]>=2.70,<3",
+    "reportlab>=4,<5",
+    "sqlmodel>=0.0.24,<0.1",
+]
+
+[dependency-groups]
+dev = ["pytest>=9,<10"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.uv]
+package = false
