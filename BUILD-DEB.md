@@ -20,7 +20,7 @@ uv sync --project backend --locked
 npm run make
 ```
 
-Electron Forge runs the production build and Python staging step as part of packaging. The build runner needs network access to retrieve build dependencies and the managed Python runtime. To build with Google Workspace support, set `OPENASSISTANT_GOOGLE_OAUTH_CLIENT` to the absolute path of your desktop OAuth client JSON before running `npm run make`.
+Electron Forge runs the production build and Python staging step as part of packaging. The build runner needs network access to retrieve build dependencies and the managed Python runtime. Users can select their own OAuth client JSON when connecting Google Workspace after installation.
 
 The Debian package is written under `out/make/deb/`. To print its exact path:
 
