@@ -1,5 +1,7 @@
 # OpenAssistant
 
+<img src="assets/octopus-icon.png" alt="OpenAssistant logo" width="128">
+
 OpenAssistant is a local-first desktop assistant for chat and background tasks. It saves conversations and tasks in a local SQLite database and includes an offline demo that needs no API key.
 
 ## Download and install
